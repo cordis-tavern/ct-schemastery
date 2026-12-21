@@ -1,0 +1,41 @@
+{
+  "name": "@cordis-tavern/ct-schemastery",
+  "description": "Type driven schema validator",
+  "version": "3.20.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cordis-tavern/ct-schemastery.git"
+  },
+  "type": "module",
+  "main": "lib/index.cjs",
+  "module": "lib/index.mjs",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "import": "./lib/index.mjs",
+      "require": "./lib/index.cjs"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.mjs",
+    "lib/index.cjs",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "src",
+    "ORIGIN.md",
+    "LICENSE.deepseek",
+    "VENDOR.md"
+  ],
+  "author": "Shigma <shigma10826@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@cordis-tavern/ct-standard-schema": "1.1.0",
+    "@cordis-tavern/ct-cosmokit": "1.10.1"
+  }
+}
